@@ -1,10 +1,9 @@
-import React from 'react'
+import React, { useState } from 'react'
 import { IoFastFoodSharp } from "react-icons/io5";
 import { FaSearch } from "react-icons/fa";
 import { LuShoppingBag } from "react-icons/lu";
 
 function Nav() {
-  
   return (
     <div className='nav-bar'>
       <div className='food-icon'>
@@ -25,7 +24,9 @@ function Nav() {
                      color:"green", fontWeight:"bold"}}>
                       0
                      </span>
-        <LuShoppingBag size={30} color='green' />
+        <LuShoppingBag size={30} color='green'/>
+          
+          <div className='sidebar'></div>
       </div>
     </div>
   )
